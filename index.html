@@ -1,0 +1,1846 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Whitethorn Games | Pleasant, Easy-Going Games for Everyone</title>
+  <meta
+    name="description"
+    content="Whitethorn Games publishes approachable, low-stress indie games built around comfort, curiosity, accessibility, and play at your own pace."
+  >
+  <meta name="theme-color" content="#17352a">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Whitethorn Games | Pleasant, Easy-Going Games for Everyone">
+  <meta
+    property="og:description"
+    content="A one-page home for Whitethorn's easy-going catalog, featured releases, platform links, accessibility values, and developer contact."
+  >
+  <meta
+    property="og:image"
+    content="https://images.squarespace-cdn.com/content/v1/58bc9fcf17bffc35906b2c61/1736535770891-30N3UAK6LKRLSF4TGNPB/Facebook_Banner_1500x505.png?format=2500w"
+  >
+  <meta property="og:url" content="https://example.com/">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Whitethorn Games | Pleasant, Easy-Going Games for Everyone">
+  <meta
+    name="twitter:description"
+    content="Approachable indies, featured games, accessibility-first values, and clean routes to support, newsletter, and publishing."
+  >
+  <meta
+    name="twitter:image"
+    content="https://images.squarespace-cdn.com/content/v1/58bc9fcf17bffc35906b2c61/1736535770891-30N3UAK6LKRLSF4TGNPB/Facebook_Banner_1500x505.png?format=2500w"
+  >
+  <link rel="icon" href="https://images.squarespace-cdn.com/content/v1/58bc9fcf17bffc35906b2c61/e0a5c2d4-107b-4ffc-a782-dbf235737b58/WTG+Logo+-+Square+-+800x800+-+transparent.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #f4efe3;
+      --bg-soft: #fbf8f0;
+      --surface: rgba(255, 252, 245, 0.8);
+      --surface-strong: #fffaf1;
+      --text: #17352a;
+      --muted: #55766a;
+      --line: rgba(23, 53, 42, 0.12);
+      --accent: #efc765;
+      --accent-deep: #b87e2d;
+      --forest: #23483a;
+      --forest-deep: #17352a;
+      --shadow: 0 24px 60px rgba(23, 53, 42, 0.14);
+      --radius: 24px;
+      --max: 1180px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Manrope", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top left, rgba(239, 199, 101, 0.35), transparent 28%),
+        radial-gradient(circle at top right, rgba(109, 161, 139, 0.24), transparent 32%),
+        linear-gradient(180deg, #fbf8f0 0%, #f5efe4 100%);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button,
+    input {
+      font: inherit;
+    }
+
+    button {
+      appearance: none;
+      -webkit-appearance: none;
+      border: 0;
+      background: none;
+      color: inherit;
+      cursor: pointer;
+      padding: 0;
+      text-align: left;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: 16px;
+      top: -48px;
+      padding: 10px 14px;
+      background: var(--forest-deep);
+      color: #fff;
+      border-radius: 999px;
+      z-index: 100;
+    }
+
+    .skip-link:focus {
+      top: 16px;
+    }
+
+    .shell {
+      width: min(calc(100% - 32px), var(--max));
+      margin: 0 auto;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      padding: 7px 14px;
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 999px;
+      font-size: 0.74rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.14em;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 0 6px rgba(239, 199, 101, 0.18);
+    }
+
+    .section-head {
+      max-width: 680px;
+      margin-bottom: 34px;
+    }
+
+    .section-head h2,
+    .hero-copy h1,
+    .cta-copy h2 {
+      margin: 0;
+      font-family: "Fraunces", serif;
+      line-height: 0.97;
+      letter-spacing: -0.04em;
+    }
+
+    .section-head h2 {
+      font-size: clamp(2rem, 4vw, 3.6rem);
+      margin-bottom: 16px;
+    }
+
+    .section-head p,
+    .hero-copy p,
+    .cta-copy p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      backdrop-filter: blur(16px);
+      background: rgba(251, 248, 240, 0.82);
+      border-bottom: 1px solid rgba(23, 53, 42, 0.08);
+    }
+
+    .header-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+      padding: 14px 0;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .brand img {
+      width: 48px;
+      height: 48px;
+      border-radius: 16px;
+      object-fit: contain;
+      background: rgba(255, 255, 255, 0.8);
+      border: 1px solid rgba(23, 53, 42, 0.08);
+      padding: 7px;
+      box-shadow: 0 12px 24px rgba(23, 53, 42, 0.1);
+    }
+
+    .brand-text strong,
+    .footer-brand strong {
+      display: block;
+      font-size: 1rem;
+      font-weight: 800;
+      letter-spacing: -0.03em;
+    }
+
+    .brand-text span,
+    .footer-brand span {
+      display: block;
+      color: var(--muted);
+      font-size: 0.84rem;
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      justify-content: flex-end;
+    }
+
+    .nav a {
+      padding: 9px 10px;
+      border-radius: 999px;
+      color: var(--muted);
+      font-size: 0.94rem;
+      font-weight: 700;
+      transition: background-color 180ms ease, color 180ms ease;
+    }
+
+    .nav a:hover,
+    .nav a:focus-visible {
+      background: rgba(23, 53, 42, 0.08);
+      color: var(--text);
+      outline: none;
+    }
+
+    .nav .nav-cta,
+    .button,
+    .link-pill,
+    .text-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      min-height: 48px;
+      padding: 0 22px;
+      border-radius: 999px;
+      border: 1px solid transparent;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      transition: transform 180ms ease, box-shadow 180ms ease, background-color 180ms ease, border-color 180ms ease;
+    }
+
+    .button:hover,
+    .button:focus-visible,
+    .nav .nav-cta:hover,
+    .nav .nav-cta:focus-visible {
+      transform: translateY(-1px);
+      outline: none;
+    }
+
+    .button-primary,
+    .nav .nav-cta {
+      color: var(--forest-deep);
+      background: linear-gradient(135deg, #f3d882, #efc765);
+      box-shadow: 0 16px 30px rgba(184, 126, 45, 0.2);
+    }
+
+    .button-secondary {
+      color: var(--forest-deep);
+      border-color: rgba(23, 53, 42, 0.16);
+      background: rgba(255, 255, 255, 0.5);
+    }
+
+    .link-pill,
+    .text-link {
+      min-height: 36px;
+      padding: 0 12px;
+      font-size: 0.82rem;
+      color: var(--forest-deep);
+      background: rgba(255, 255, 255, 0.72);
+      border-color: rgba(23, 53, 42, 0.18);
+      box-shadow: 0 4px 10px rgba(23, 53, 42, 0.04);
+    }
+
+    .text-link {
+      min-height: 40px;
+      padding: 0 10px;
+      border-radius: 10px;
+      font-size: 0.95rem;
+      background: rgba(255, 255, 255, 0.72);
+    }
+
+    .hero {
+      padding: 54px 0 36px;
+    }
+
+    .hero-wrap {
+      display: grid;
+      grid-template-columns: minmax(0, 1.05fr) minmax(320px, 0.95fr);
+      gap: 28px;
+      align-items: stretch;
+    }
+
+    .hero-copy,
+    .hero-visual {
+      position: relative;
+      overflow: hidden;
+      border-radius: calc(var(--radius) + 6px);
+      box-shadow: var(--shadow);
+    }
+
+    .hero-copy {
+      padding: clamp(28px, 4vw, 52px);
+      background:
+        linear-gradient(145deg, rgba(23, 53, 42, 0.98), rgba(35, 72, 58, 0.92)),
+        linear-gradient(180deg, rgba(239, 199, 101, 0.18), transparent);
+      color: white;
+    }
+
+    .hero-copy p {
+      color: rgba(255, 255, 255, 0.78);
+      max-width: 40rem;
+    }
+
+    .hero-copy h1 {
+      font-size: clamp(3rem, 7vw, 6.6rem);
+      margin: 18px 0 20px;
+      max-width: 10ch;
+    }
+
+    .hero-copy .lead {
+      font-size: 1.08rem;
+      max-width: 45rem;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin: 28px 0 30px;
+    }
+
+    .hero-proof {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .proof-chip {
+      padding: 14px 16px;
+      border-radius: 20px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .proof-chip strong {
+      display: block;
+      font-size: 1rem;
+      letter-spacing: -0.03em;
+    }
+
+    .proof-chip span {
+      display: block;
+      margin-top: 4px;
+      color: rgba(255, 255, 255, 0.72);
+      font-size: 0.88rem;
+    }
+
+    .hero-visual {
+      min-height: 620px;
+      padding: 18px;
+      background:
+        radial-gradient(circle at top, rgba(239, 199, 101, 0.24), transparent 38%),
+        linear-gradient(180deg, rgba(255, 250, 241, 0.96), rgba(234, 242, 236, 0.94));
+      border: 1px solid rgba(23, 53, 42, 0.08);
+    }
+
+    .visual-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      height: 100%;
+    }
+
+    .visual-card,
+    .value-card,
+    .feature-card,
+    .platform-card,
+    .split-card,
+    .cta-card,
+    .footer-card {
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--surface);
+      backdrop-filter: blur(10px);
+    }
+
+    .visual-card {
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      min-height: 0;
+      box-shadow: 0 16px 28px rgba(23, 53, 42, 0.08);
+    }
+
+    .visual-card.large {
+      grid-column: span 2;
+    }
+
+    .visual-card img {
+      height: 100%;
+      min-height: 190px;
+      object-fit: cover;
+    }
+
+    .visual-copy {
+      padding: 16px 18px 18px;
+      background: linear-gradient(180deg, rgba(255, 250, 241, 0.75), rgba(255, 250, 241, 0.96));
+    }
+
+    .visual-copy strong {
+      display: block;
+      font-size: 1.02rem;
+      letter-spacing: -0.03em;
+      margin-bottom: 4px;
+    }
+
+    .visual-copy span {
+      display: block;
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    main section {
+      padding: 42px 0;
+    }
+
+    .story-grid,
+    .platform-grid,
+    .split-grid,
+    .footer-grid {
+      display: grid;
+      gap: 20px;
+    }
+
+    .story-grid {
+      grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+      align-items: start;
+    }
+
+    .story-copy {
+      padding-right: 14px;
+    }
+
+    .story-copy p {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .values {
+      display: grid;
+      gap: 16px;
+    }
+
+    .value-card,
+    .split-card,
+    .cta-card,
+    .footer-card {
+      padding: 22px;
+      box-shadow: 0 10px 24px rgba(23, 53, 42, 0.06);
+    }
+
+    .value-card strong,
+    .split-card h3,
+    .cta-card h3,
+    .footer-card h3 {
+      display: block;
+      font-size: 1.15rem;
+      letter-spacing: -0.03em;
+      margin-bottom: 10px;
+    }
+
+    .value-card p,
+    .split-card p,
+    .footer-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .feature-card {
+      overflow: hidden;
+      box-shadow: var(--shadow);
+    }
+
+    .feature-card img {
+      aspect-ratio: 16 / 10;
+      width: 100%;
+      object-fit: cover;
+    }
+
+    .feature-copy {
+      padding: 22px;
+    }
+
+    .tag-row,
+    .catalog-list,
+    .link-list,
+    .footer-links,
+    .social-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tag,
+    .catalog-list a,
+    .link-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 34px;
+      padding: 0 12px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: rgba(255, 255, 255, 0.64);
+      color: var(--muted);
+      font-size: 0.82rem;
+      font-weight: 700;
+    }
+
+    .feature-copy h3,
+    .catalog-heading {
+      margin: 0 0 10px;
+      font-family: "Fraunces", serif;
+      font-size: 1.9rem;
+      letter-spacing: -0.04em;
+    }
+
+    .feature-copy p {
+      margin: 0 0 18px;
+      color: var(--muted);
+      font-size: 0.97rem;
+    }
+
+    .feature-footer,
+    .footer-meta {
+      display: flex;
+      justify-content: space-between;
+      gap: 16px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    .text-link {
+      color: var(--forest-deep);
+      font-weight: 800;
+    }
+
+    .catalog-panel,
+    .platform-panel,
+    .cta-band {
+      padding: clamp(24px, 3vw, 34px);
+      border-radius: calc(var(--radius) + 6px);
+      box-shadow: var(--shadow);
+    }
+
+    .catalog-panel {
+      background:
+        linear-gradient(180deg, rgba(255, 250, 241, 0.96), rgba(248, 244, 234, 0.98));
+      border: 1px solid var(--line);
+    }
+
+    .catalog-top {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      gap: 18px;
+      align-items: end;
+      margin-bottom: 24px;
+    }
+
+    .catalog-top p {
+      margin: 0;
+      max-width: 52rem;
+      color: var(--muted);
+    }
+
+    .catalog-list a:hover,
+    .catalog-list a:focus-visible,
+    .link-pill:hover,
+    .link-pill:focus-visible,
+    .social-list a:hover,
+    .social-list a:focus-visible {
+      border-color: rgba(23, 53, 42, 0.2);
+      background: #fff;
+      color: var(--text);
+      outline: none;
+    }
+
+    .platform-panel {
+      background: linear-gradient(140deg, rgba(23, 53, 42, 0.98), rgba(35, 72, 58, 0.96));
+      color: white;
+    }
+
+    .platform-panel .section-head p,
+    .platform-card p,
+    .platform-card span {
+      color: rgba(255, 255, 255, 0.74);
+    }
+
+    .platform-grid {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
+
+    .platform-card {
+      padding: 22px 18px;
+      border-color: rgba(255, 255, 255, 0.12);
+      background: rgba(255, 255, 255, 0.06);
+    }
+
+    .platform-card strong {
+      display: block;
+      font-size: 1rem;
+      margin-bottom: 6px;
+      letter-spacing: -0.02em;
+    }
+
+    .platform-links {
+      margin-top: 22px;
+    }
+
+    .platform-links .link-pill {
+      color: white;
+      background: rgba(255, 255, 255, 0.08);
+      border-color: rgba(255, 255, 255, 0.14);
+    }
+
+    .split-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .split-card ul,
+    .footer-links,
+    .notes {
+      margin: 14px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .split-card li,
+    .notes li {
+      position: relative;
+      padding-left: 16px;
+      margin-bottom: 10px;
+      color: var(--muted);
+    }
+
+    .split-card li::before,
+    .notes li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.7em;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent-deep);
+    }
+
+    .cta-band {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(280px, 0.8fr);
+      gap: 18px;
+      align-items: stretch;
+      background:
+        radial-gradient(circle at top left, rgba(239, 199, 101, 0.38), transparent 28%),
+        linear-gradient(160deg, rgba(255, 250, 241, 0.98), rgba(231, 240, 234, 0.98));
+      border: 1px solid var(--line);
+    }
+
+    .cta-copy h2 {
+      font-size: clamp(2.2rem, 4.6vw, 4.1rem);
+      margin-bottom: 14px;
+    }
+
+    .cta-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .cta-card p + p {
+      margin-top: 10px;
+    }
+
+    .site-footer {
+      padding: 0 0 56px;
+    }
+
+    .footer-grid {
+      grid-template-columns: 1.1fr 0.9fr 0.9fr;
+      align-items: start;
+    }
+
+    .footer-brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    .footer-brand img {
+      width: 52px;
+      height: 52px;
+      border-radius: 18px;
+      background: white;
+      border: 1px solid var(--line);
+      padding: 8px;
+    }
+
+    .footer-links li {
+      margin-bottom: 10px;
+      color: var(--muted);
+    }
+
+    .footer-links a,
+    .social-list a {
+      color: var(--text);
+      font-weight: 700;
+    }
+
+    .social-list a {
+      min-height: 40px;
+      padding: 0 14px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.64);
+    }
+
+    .modal-trigger {
+      cursor: pointer;
+    }
+
+    .modal-shell {
+      position: fixed;
+      inset: 0;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      z-index: 100;
+    }
+
+    .modal-shell.is-open {
+      display: flex;
+    }
+
+    .modal-backdrop {
+      position: absolute;
+      inset: 0;
+      background: rgba(23, 53, 42, 0.48);
+      backdrop-filter: blur(10px);
+    }
+
+    .modal-panel {
+      position: relative;
+      width: min(900px, 100%);
+      max-height: min(82vh, 920px);
+      overflow: hidden;
+      border-radius: 30px;
+      border: 1px solid rgba(23, 53, 42, 0.12);
+      background:
+        radial-gradient(circle at top left, rgba(239, 199, 101, 0.22), transparent 30%),
+        linear-gradient(180deg, rgba(255, 250, 241, 0.98), rgba(247, 242, 232, 0.98));
+      box-shadow: 0 30px 80px rgba(23, 53, 42, 0.22);
+    }
+
+    .modal-scroll {
+      max-height: min(82vh, 920px);
+      overflow: auto;
+      padding: 26px;
+    }
+
+    .modal-media {
+      margin: -4px -4px 22px;
+      overflow: hidden;
+      border-radius: 24px;
+      border: 1px solid rgba(23, 53, 42, 0.1);
+      background: linear-gradient(135deg, rgba(35, 72, 58, 0.92), rgba(109, 161, 139, 0.82));
+      min-height: 220px;
+      box-shadow: 0 18px 36px rgba(23, 53, 42, 0.12);
+    }
+
+    .modal-media[hidden] {
+      display: none;
+    }
+
+    .modal-media img {
+      width: 100%;
+      height: clamp(220px, 32vw, 320px);
+      object-fit: cover;
+      object-position: center;
+    }
+
+    .modal-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 18px;
+      margin-bottom: 18px;
+    }
+
+    .modal-kicker {
+      display: inline-flex;
+      align-items: center;
+      min-height: 30px;
+      padding: 0 10px;
+      border-radius: 999px;
+      border: 1px solid rgba(23, 53, 42, 0.12);
+      background: rgba(255, 255, 255, 0.7);
+      color: var(--muted);
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .modal-title {
+      margin: 12px 0 8px;
+      font-family: "Fraunces", serif;
+      font-size: clamp(2rem, 4vw, 3.3rem);
+      line-height: 0.98;
+      letter-spacing: -0.04em;
+    }
+
+    .modal-subtitle {
+      margin: 0;
+      max-width: 56rem;
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    .modal-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin: 18px 0 4px;
+    }
+
+    .modal-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin: 18px 0 6px;
+    }
+
+    .modal-action {
+      text-decoration: none;
+    }
+
+    .modal-chip {
+      display: inline-flex;
+      align-items: center;
+      min-height: 34px;
+      padding: 0 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(23, 53, 42, 0.12);
+      background: rgba(255, 255, 255, 0.76);
+      color: var(--forest-deep);
+      font-size: 0.82rem;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+
+    .modal-close {
+      flex: 0 0 auto;
+      width: 46px;
+      height: 46px;
+      border-radius: 999px;
+      border: 1px solid rgba(23, 53, 42, 0.14);
+      background: rgba(255, 255, 255, 0.82);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.25rem;
+      line-height: 1;
+    }
+
+    .modal-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 20px;
+    }
+
+    .modal-card {
+      padding: 18px;
+      border-radius: 22px;
+      border: 1px solid rgba(23, 53, 42, 0.1);
+      background: rgba(255, 255, 255, 0.72);
+      box-shadow: 0 10px 24px rgba(23, 53, 42, 0.06);
+    }
+
+    .modal-card h4 {
+      margin: 0 0 8px;
+      font-size: 1rem;
+      letter-spacing: -0.02em;
+    }
+
+    .modal-card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.94rem;
+    }
+
+    .modal-list {
+      margin: 20px 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 12px;
+    }
+
+    .modal-section {
+      margin-top: 22px;
+    }
+
+    .modal-section[hidden] {
+      display: none;
+    }
+
+    .modal-section-title {
+      margin: 0 0 10px;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+      font-weight: 800;
+    }
+
+    .modal-list li {
+      padding: 16px 18px;
+      border-radius: 18px;
+      border: 1px solid rgba(23, 53, 42, 0.1);
+      background: rgba(255, 255, 255, 0.72);
+      color: var(--muted);
+    }
+
+    .modal-list strong {
+      display: block;
+      margin-bottom: 6px;
+      color: var(--text);
+      font-size: 0.98rem;
+    }
+
+    .modal-note {
+      margin-top: 20px;
+      padding: 16px 18px;
+      border-radius: 18px;
+      background: rgba(35, 72, 58, 0.08);
+      color: var(--forest-deep);
+      font-size: 0.94rem;
+    }
+
+    .footer-meta {
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+
+    @media (max-width: 1100px) {
+      .hero-wrap,
+      .story-grid,
+      .cta-band,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .platform-grid,
+      .split-grid,
+      .feature-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .hero-visual {
+        min-height: 0;
+      }
+    }
+
+    @media (max-width: 760px) {
+      .shell {
+        width: min(calc(100% - 24px), var(--max));
+      }
+
+      .header-row {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .nav {
+        justify-content: flex-start;
+        overflow-x: auto;
+        scrollbar-width: none;
+        white-space: nowrap;
+      }
+
+      .nav::-webkit-scrollbar {
+        display: none;
+      }
+
+      .hero {
+        padding-top: 28px;
+      }
+
+      .hero-proof,
+      .feature-grid,
+      .platform-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .visual-grid,
+      .split-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .visual-card.large {
+        grid-column: auto;
+      }
+
+      .catalog-top {
+        grid-template-columns: 1fr;
+      }
+
+      .modal-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-copy,
+      .platform-panel,
+      .catalog-panel,
+      .cta-band {
+        border-radius: 28px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="shell header-row">
+      <a class="brand" href="#top" aria-label="Whitethorn Games home">
+        <img src="https://images.squarespace-cdn.com/content/v1/58bc9fcf17bffc35906b2c61/e0a5c2d4-107b-4ffc-a782-dbf235737b58/WTG+Logo+-+Square+-+800x800+-+transparent.png" alt="Whitethorn Games logo">
+        <span class="brand-text">
+          <strong>Whitethorn Games</strong>
+          <span>Pleasant, easy-going games for everyone</span>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#about">About</a>
+        <a href="#featured">Featured</a>
+        <a href="#catalog">Catalog</a>
+        <a href="#platforms">Where to play</a>
+        <a href="#values">Values</a>
+        <a class="nav-cta" href="mailto:hello@whitethorngames.com">Pitch your game</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero shell" id="top">
+      <div class="hero-wrap">
+        <div class="hero-copy">
+          <span class="eyebrow">Defenders of easy games</span>
+          <h1>Pleasant, easy-going games for everyone.</h1>
+          <p class="lead">
+            Whitethorn Games publishes approachable indies that respect your time, welcome more kinds of players,
+            and prove low-stress play can still feel rich, stylish, and full of personality.
+          </p>
+
+          <div class="hero-actions">
+            <a class="button button-primary" href="#featured">Explore the catalog</a>
+            <a class="button button-secondary" href="mailto:hello@whitethorngames.com">Developer inquiries</a>
+          </div>
+
+          <div class="hero-proof" aria-label="Whitethorn values">
+            <div class="proof-chip">
+              <strong>Easy-going</strong>
+              <span>No prior gaming knowledge required.</span>
+            </div>
+            <div class="proof-chip">
+              <strong>Bite-sized</strong>
+              <span>Play in pieces and come back without penalty.</span>
+            </div>
+            <div class="proof-chip">
+              <strong>Inclusive</strong>
+              <span>Accessibility and representation stay in scope.</span>
+            </div>
+          </div>
+        </div>
+
+        <aside class="hero-visual" aria-label="Featured Whitethorn game artwork">
+          <div class="visual-grid">
+            <article class="visual-card large">
+              <img
+                src="https://images.squarespace-cdn.com/content/v1/58bc9fcf17bffc35906b2c61/1712670943432-64YR64H5SJOFOQGQWA8G/BotanyManor_KeyArt_Landscape.png?format=2500w"
+                alt="Botany Manor artwork showing the manor grounds and gardens"
+              >
+              <div class="visual-copy">
+                <strong>Botany Manor</strong>
+                <span>Exploration puzzle design with a calm, tactile sense of discovery.</span>
+              </div>
+            </article>
+
+            <article class="visual-card">
+              <img
+                src="https://images.squarespace-cdn.com/content/v1/58bc9fcf17bffc35906b2c61/1676335379024-5X4M3GQM4CC3NT50HX6H/Banner_01.png?format=2500w"
+                alt="Magical Delicacy pixel art marketplace scene"
+              >
+              <div class="visual-copy">
+                <strong>Magical Delicacy</strong>
+                <span>Wholesome cooking, platforming, and charm-forward craft.</span>
+              </div>
+            </article>
+
+            <article class="visual-card">
+              <img
+                src="https://images.squarespace-cdn.com/content/v1/58bc9fcf17bffc35906b2c61/1741791173323-TVVRT3SMA661IE6JRJZF/SPS_KeyArtNoLogo4k.png?format=2500w"
+                alt="Spray Paint Simulator artwork with bright paint rollers and a cheerful scene"
+              >
+              <div class="visual-copy">
+                <strong>Spray Paint Simulator</strong>
+                <span>Relaxing restoration, creativity, and colorful satisfaction.</span>
+              </div>
+            </article>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="shell" id="about">
+      <div class="story-grid">
+        <div class="story-copy">
+          <div class="section-head">
+            <h2>Low-stress doesn't mean low ambition.</h2>
+            <p>
+              Whitethorn's strongest brand signal is simple: games should be welcoming. The catalog is built around
+              comfort, curiosity, and clarity, with titles that can be picked up by new players, enjoyed in small
+              sessions, and explored without shame or friction.
+            </p>
+          </div>
+
+          <p>
+            Across cozy adventures, gentle sims, friend-em-ups, and thoughtful narrative games, the throughline is a
+            respectful play experience. That includes accessibility work, inclusive publishing choices, and a clear
+            point of view about who games are for.
+          </p>
+          <p>
+            The result is a catalog with range, but also a real editorial identity: games that feel pleasant to enter,
+            easy to return to, and generous with the people playing them.
+          </p>
+        </div>
+
+        <div class="values" aria-label="Whitethorn brand pillars">
+          <article class="value-card">
+            <strong>Easy-going by design</strong>
+            <p>Approachable games that do not demand dexterity, genre fluency, or prior gaming habits to enjoy.</p>
+          </article>
+          <article class="value-card">
+            <strong>Built for real life</strong>
+            <p>Playable in small slices, easy to step away from, and welcoming when you come back later.</p>
+          </article>
+          <article class="value-card">
+            <strong>Inclusive in practice</strong>
+            <p>Accessibility, representation, and player comfort are treated as product choices, not afterthoughts.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell" id="featured">
+      <div class="section-head">
+        <h2>Featured games with a clear point of view.</h2>
+        <p>
+          A representative mix of the Whitethorn catalog: cozy, curious, colorful, and varied enough to show the
+          publisher's taste without turning this landing into a heavy archive.
+        </p>
+      </div>
+
+      <div class="feature-grid">
+        <article class="feature-card">
+          <img src="https://images.squarespace-cdn.com/content/v1/58bc9fcf17bffc35906b2c61/1712670958175-36AAYDSTR5T4VH1U9SQ1/BotanyManor_KeyArt_Square.png?format=1500w" alt="Botany Manor key art">
+          <div class="feature-copy">
+            <div class="tag-row">
+              <span class="tag">Puzzle</span>
+              <span class="tag">Exploration</span>
+              <span class="tag">Relaxed discovery</span>
+            </div>
+            <h3>Botany Manor</h3>
+            <p>Explore a grand manor, follow clues hidden in books and objects, and bring forgotten flora back to life.</p>
+            <div class="feature-footer">
+              <button class="text-link modal-trigger" type="button" data-modal-key="botany-manor">View game</button>
+              <button class="text-link modal-trigger" type="button" data-modal-key="botany-manor-store">Where to play</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature-card">
+          <img src="http://static1.squarespace.com/static/58bc9fcf17bffc35906b2c61/t/5dcd8f0b29397e43c93f389a/1573752709470/Calico+1.png?format=1500w" alt="Calico cat cafe artwork">
+          <div class="feature-copy">
+            <div class="tag-row">
+              <span class="tag">Cafe sim</span>
+              <span class="tag">Community</span>
+              <span class="tag">Casual</span>
+            </div>
+            <h3>Calico</h3>
+            <p>Build a cat cafe, collect cuddly animals, and fill a magical island with pastries, potions, and gentle chaos.</p>
+            <div class="feature-footer">
+              <button class="text-link modal-trigger" type="button" data-modal-key="calico">View game</button>
+              <button class="text-link modal-trigger" type="button" data-modal-key="calico-store">Where to play</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature-card">
+          <img src="http://static1.squarespace.com/static/58bc9fcf17bffc35906b2c61/t/60b543ae7a4d1705d0537976/1722525976794/lake_1920x1080_titled.png?format=1500w" alt="Lake artwork showing a postal truck in a small town">
+          <div class="feature-copy">
+            <div class="tag-row">
+              <span class="tag">Narrative</span>
+              <span class="tag">Slice of life</span>
+              <span class="tag">Choice-driven</span>
+            </div>
+            <h3>Lake</h3>
+            <p>Take a break from city life, deliver mail in your hometown, and shape a quiet story at your own pace.</p>
+            <div class="feature-footer">
+              <button class="text-link modal-trigger" type="button" data-modal-key="lake">View game</button>
+              <button class="text-link modal-trigger" type="button" data-modal-key="lake-store">Where to play</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="feature-card">
+          <img src="http://static1.squarespace.com/static/58bc9fcf17bffc35906b2c61/t/633d9e908ba5c86b3aea180c/1664993488283/MythWrecked.jpg?format=1500w" alt="Mythwrecked artwork of a bright island and ancient ruins">
+          <div class="feature-copy">
+            <div class="tag-row">
+              <span class="tag">Adventure</span>
+              <span class="tag">Exploration</span>
+              <span class="tag">Friend-em-up</span>
+            </div>
+            <h3>Mythwrecked: Ambrosia Island</h3>
+            <p>Restore the memories of forgotten Greek gods on a sunny island built for wandering, helping, and treasure hunting.</p>
+            <div class="feature-footer">
+              <button class="text-link modal-trigger" type="button" data-modal-key="mythwrecked">View game</button>
+              <button class="text-link modal-trigger" type="button" data-modal-key="mythwrecked-store">Where to play</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="shell" id="catalog">
+      <div class="catalog-panel">
+        <div class="catalog-top">
+          <div>
+            <span class="eyebrow" style="border-color: rgba(23, 53, 42, 0.12); color: var(--forest-deep);">Compact catalog</span>
+            <h2 class="catalog-heading">More of the catalog, without the clutter.</h2>
+            <p>
+              Whitethorn's breadth matters. This lighter layer shows the range of the label while keeping the page focused
+              on a clean story instead of reproducing a full archive.
+            </p>
+          </div>
+          <button class="button button-secondary modal-trigger" type="button" data-modal-key="all-games">Browse all games</button>
+        </div>
+
+        <div class="catalog-list" aria-label="Additional Whitethorn titles">
+          <button type="button" class="link-pill modal-trigger" data-modal-key="aground">Aground</button>
+          <button type="button" class="link-pill modal-trigger" data-modal-key="apico">APICO</button>
+          <button type="button" class="link-pill modal-trigger" data-modal-key="beasts">Beasts of Maravilla Island</button>
+          <button type="button" class="link-pill modal-trigger" data-modal-key="evans-remains">Evan&apos;s Remains</button>
+          <button type="button" class="link-pill modal-trigger" data-modal-key="kana-quest">Kana Quest</button>
+          <button type="button" class="link-pill modal-trigger" data-modal-key="magical-delicacy">Magical Delicacy</button>
+          <button type="button" class="link-pill modal-trigger" data-modal-key="onsen-master">Onsen Master</button>
+          <button type="button" class="link-pill modal-trigger" data-modal-key="princess-farmer">Princess Farmer</button>
+          <button type="button" class="link-pill modal-trigger" data-modal-key="recall">RE:CALL</button>
+          <button type="button" class="link-pill modal-trigger" data-modal-key="slime-heroes">Slime Heroes</button>
+          <button type="button" class="link-pill modal-trigger" data-modal-key="spray-paint-simulator">Spray Paint Simulator</button>
+          <button type="button" class="link-pill modal-trigger" data-modal-key="teacup">Teacup</button>
+          <button type="button" class="link-pill modal-trigger" data-modal-key="forest-cathedral">The Forest Cathedral</button>
+          <button type="button" class="link-pill modal-trigger" data-modal-key="we-should-talk">We Should Talk</button>
+          <button type="button" class="link-pill modal-trigger" data-modal-key="wytchwood">Wytchwood</button>
+          <button type="button" class="link-pill modal-trigger" data-modal-key="kernel-hearts">Kernel Hearts</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell" id="platforms">
+      <div class="platform-panel">
+        <div class="section-head">
+          <h2>Meet players where they already play.</h2>
+          <p>
+            Whitethorn's catalog spans the major platforms people actually use, which strengthens trust and makes the
+            landing useful instead of purely promotional.
+          </p>
+        </div>
+
+        <div class="platform-grid">
+          <article class="platform-card">
+            <strong>PC storefronts</strong>
+            <p>Steam, Epic Games Store, GOG, and Humble give the catalog strong desktop reach.</p>
+          </article>
+          <article class="platform-card">
+            <strong>Console</strong>
+            <p>Nintendo Switch, PlayStation, and Xbox support the easy pick-up-and-play positioning.</p>
+          </article>
+          <article class="platform-card">
+            <strong>Mobile</strong>
+            <p>Selected titles extend the audience on Google Play and the App Store.</p>
+          </article>
+          <article class="platform-card">
+            <strong>Store-link model</strong>
+            <p>Individual store pages keep "where to play" simple without forcing a heavy platform system into the landing.</p>
+          </article>
+        </div>
+
+        <div class="platform-links link-list" aria-label="Platform and store links">
+          <a class="link-pill" href="https://store.steampowered.com/curator/33246218-Whitethorn-Games/">Steam</a>
+          <button class="link-pill modal-trigger" type="button" data-modal-key="epic-games-store">Epic Games Store</button>
+          <button class="link-pill modal-trigger" type="button" data-modal-key="nintendo-switch-games">Nintendo Switch</button>
+          <button class="link-pill modal-trigger" type="button" data-modal-key="playstation-games">PlayStation</button>
+          <button class="link-pill modal-trigger" type="button" data-modal-key="xbox-games">Xbox</button>
+          <a class="link-pill" href="https://www.gog.com/en/games?query=Whitethorn%20Games&order=desc:score">GOG</a>
+          <a class="link-pill" href="https://www.humblebundle.com/store/search?sort=bestselling&search=Whitethorn%20Games&page=1">Humble</a>
+          <a class="link-pill" href="https://play.google.com/store/apps/dev?id=8238310851330283279&hl=en&gl=US">Google Play</a>
+          <a class="link-pill" href="https://apps.apple.com/us/developer/whitethorn-digital/id1522810415">App Store</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell" id="values">
+      <div class="section-head">
+        <h2>Accessibility and publishing with real utility.</h2>
+        <p>
+          These are high-signal trust builders from the old site. They deserve space on the landing, but in a tighter,
+          more useful form than the original multi-page sprawl.
+        </p>
+      </div>
+
+      <div class="split-grid">
+        <article class="split-card">
+          <h3>Accessibility and inclusion</h3>
+          <p>
+            Whitethorn positions accessibility as an active product concern. The site maintains a dedicated accessibility
+            hub and feature lists for individual games to help players decide what fits them best.
+          </p>
+          <ul>
+            <li>Pleasant, cozy, inclusive games for a wider range of lived experiences and preferences.</li>
+            <li>Per-game accessibility pages help players make informed choices before they buy.</li>
+            <li>Support stays easy to find with a bug report route and direct help email.</li>
+          </ul>
+          <div class="link-list" style="margin-top: 18px;">
+            <button class="link-pill modal-trigger" type="button" data-modal-key="accessibility">Accessibility hub</button>
+            <button class="link-pill modal-trigger" type="button" data-modal-key="support">Support</button>
+            <a class="link-pill" href="mailto:hello@whitethorngames.com">hello@whitethorngames.com</a>
+          </div>
+        </article>
+
+        <article class="split-card">
+          <h3>Publishing fit</h3>
+          <p>
+            The publishing pages underline the same editorial stance as the catalog: approachable games, inclusive teams,
+            and support that helps developers ship with more clarity and less chaos.
+          </p>
+          <ul>
+            <li>Looking for comfortable, rewarding experiences with clear accessibility and representation goals.</li>
+            <li>Publishing support includes QA, usability testing, localization, marketing, and funding guidance.</li>
+            <li>Public transparency metrics and sample agreement materials reinforce trust for prospective partners.</li>
+          </ul>
+          <ul class="notes">
+            <li>Founded in 2016 with 17 employees listed on the public transparency page.</li>
+            <li>Average direct funding per title is published as $280,000 with 29.45% average net revenue share.</li>
+          </ul>
+          <div class="link-list" style="margin-top: 18px;">
+            <a class="link-pill" href="mailto:hello@whitethorngames.com">Pitch your game</a>
+            <button class="link-pill modal-trigger" type="button" data-modal-key="publishing">Publishing overview</button>
+            <button class="link-pill modal-trigger" type="button" data-modal-key="transparency">Transparency metrics</button>
+            <a class="link-pill" href="https://drive.google.com/file/d/1R73TjT6A2ULycXSSD6Bv1IJLEKMO2Oik/view?usp=sharing">Agreement template</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="shell">
+      <div class="cta-band">
+        <div class="cta-copy">
+          <span class="eyebrow" style="border-color: rgba(23, 53, 42, 0.12); color: var(--forest-deep);">Stay connected</span>
+          <h2>News, support, and community without hunting for the right page.</h2>
+          <p>
+            The old site spreads these utilities across several pages. On a one-page landing, the better move is to keep
+            them grouped, obvious, and one click away.
+          </p>
+          <div class="cta-actions">
+            <button class="button button-primary modal-trigger" type="button" data-modal-key="newsletter">Join the newsletter</button>
+            <a class="button button-secondary" href="https://discord.gg/whitethorngames">Join Discord</a>
+          </div>
+        </div>
+
+        <aside class="cta-card">
+          <h3>Quick routes</h3>
+          <p>Get product updates and release news through the newsletter.</p>
+          <p>Report bugs through Whitethorn's support flow or reach the team directly by email.</p>
+          <p>Follow the publisher on social platforms for new trailers, showcases, and catalog updates.</p>
+          <div class="link-list" style="margin-top: 18px;">
+            <button class="link-pill modal-trigger" type="button" data-modal-key="news">News</button>
+            <a class="link-pill" href="https://forms.gle/jGBNeagGGjwJNTSQ9">Report a bug</a>
+            <button class="link-pill modal-trigger" type="button" data-modal-key="careers">Careers</button>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer shell">
+    <div class="footer-grid">
+      <section class="footer-card">
+        <div class="footer-brand">
+          <img src="https://images.squarespace-cdn.com/content/v1/58bc9fcf17bffc35906b2c61/e0a5c2d4-107b-4ffc-a782-dbf235737b58/WTG+Logo+-+Square+-+800x800+-+transparent.png" alt="Whitethorn Games logo">
+          <div>
+            <strong>Whitethorn Games</strong>
+            <span>Approachable indies with comfort, clarity, and character.</span>
+          </div>
+        </div>
+        <p>
+          A distilled home for the catalog, values, and utility links that matter most in a first-stop publisher landing
+          experience.
+        </p>
+        <div class="footer-meta">
+          <span>&copy; 2026 Whitethorn Games</span>
+          <span>One page. Lightweight. Easy to navigate.</span>
+        </div>
+      </section>
+
+      <section class="footer-card">
+        <h3>Helpful links</h3>
+        <ul class="footer-links">
+          <li><button type="button" class="link-pill modal-trigger" data-modal-key="all-games">All games</button></li>
+          <li><button type="button" class="link-pill modal-trigger" data-modal-key="accessibility">Accessibility</button></li>
+          <li><button type="button" class="link-pill modal-trigger" data-modal-key="support">Support</button></li>
+          <li><button type="button" class="link-pill modal-trigger" data-modal-key="publishing">Publishing</button></li>
+          <li><button type="button" class="link-pill modal-trigger" data-modal-key="transparency">Transparency</button></li>
+          <li><button type="button" class="link-pill modal-trigger" data-modal-key="newsletter">Newsletter</button></li>
+          <li><button type="button" class="link-pill modal-trigger" data-modal-key="news">News</button></li>
+        </ul>
+      </section>
+
+      <section class="footer-card">
+        <h3>Contact and social</h3>
+        <ul class="footer-links">
+          <li><a class="link-pill" href="mailto:hello@whitethorngames.com">hello@whitethorngames.com</a></li>
+          <li><a class="link-pill" href="mailto:press@whitethorngames.com">press@whitethorngames.com</a></li>
+          <li><a class="link-pill" href="https://forms.gle/jGBNeagGGjwJNTSQ9">Bug report form</a></li>
+          <li><button type="button" class="link-pill modal-trigger" data-modal-key="careers">Careers</button></li>
+        </ul>
+        <div class="social-list" style="margin-top: 18px;">
+          <a class="link-pill" href="https://discord.gg/whitethorngames">Discord</a>
+          <a class="link-pill" href="https://www.instagram.com/whitethorngames/">Instagram</a>
+          <a class="link-pill" href="https://twitter.com/whitethorngames">Twitter</a>
+          <a class="link-pill" href="https://bsky.app/profile/whitethorngames.bsky.social">BlueSky</a>
+          <a class="link-pill" href="https://www.facebook.com/WhitethornGames">Facebook</a>
+          <a class="link-pill" href="https://www.tiktok.com/@whitethorngames">TikTok</a>
+          <a class="link-pill" href="https://www.youtube.com/c/WhitethornGames">YouTube</a>
+        </div>
+      </section>
+    </div>
+  </footer>
+
+  <div class="modal-shell" id="detail-modal" aria-hidden="true">
+    <div class="modal-backdrop" data-modal-close></div>
+    <section class="modal-panel" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-scroll">
+        <div class="modal-top">
+        <div>
+          <span class="modal-kicker" id="modal-kicker">Overview</span>
+          <h2 class="modal-title" id="modal-title">Modal title</h2>
+          <p class="modal-subtitle" id="modal-subtitle"></p>
+          <div class="modal-chips" id="modal-chips"></div>
+          <div class="modal-actions" id="modal-actions" hidden></div>
+        </div>
+          <button class="modal-close" type="button" aria-label="Close modal" data-modal-close>&times;</button>
+        </div>
+        <div class="modal-media" id="modal-media" hidden>
+          <img id="modal-image" alt="">
+        </div>
+        <div class="modal-grid" id="modal-grid"></div>
+        <section class="modal-section" id="modal-facts-section" hidden>
+          <h3 class="modal-section-title">Page Highlights</h3>
+          <ul class="modal-list" id="modal-facts"></ul>
+        </section>
+        <section class="modal-section" id="modal-platforms-section" hidden>
+          <h3 class="modal-section-title">Platforms</h3>
+          <div class="modal-chips" id="modal-platforms"></div>
+        </section>
+        <section class="modal-section" id="modal-signals-section" hidden>
+          <h3 class="modal-section-title">Signals</h3>
+          <ul class="modal-list" id="modal-signals"></ul>
+        </section>
+        <section class="modal-section" id="modal-games-section" hidden>
+          <h3 class="modal-section-title">Representative Titles</h3>
+          <div class="modal-chips" id="modal-games"></div>
+        </section>
+        <section class="modal-section" id="modal-stats-section" hidden>
+          <h3 class="modal-section-title">Published Metrics</h3>
+          <ul class="modal-list" id="modal-stats"></ul>
+        </section>
+        <div class="modal-note" id="modal-note"></div>
+      </div>
+    </section>
+  </div>
+
+  <script>
+    const modalContent = {
+      "botany-manor": {
+        kicker: "Featured Game",
+        title: "Botany Manor",
+        subtitle: "Play as retired botanist Arabella Greene and bring forgotten plants back to life by following clues hidden in books, notes, and household objects throughout the manor.",
+        image: "https://images.squarespace-cdn.com/content/v1/58bc9fcf17bffc35906b2c61/1665001410431-1E2VZR8Z5N0LEIY8ZAZS/KeyArt_1080notitle.png?format=2500w",
+        chips: ["Puzzle", "Exploration", "Relaxing", "Historical"],
+        cards: [
+          { title: "Overview", text: "Explore the manor and grounds, collect seeds, and discover what each unusual specimen needs in order to flourish." },
+          { title: "Setting", text: "Arabella Greene's work as a nineteenth-century botanist gives the puzzles a historical frame grounded in journals, diagrams, and observation." }
+        ],
+        facts: ["Clues are hidden in books, notes, letters, and the objects placed around the estate.", "Each plant requires a specific habitat before it will bloom.", "The game page treated curiosity, not pressure, as the main reward loop."],
+        signals: ["PC", "Nintendo Switch", "Xbox One and Series S|X", "PlayStation"],
+        actions: [
+          { label: "Steam", url: "https://store.steampowered.com/app/1425350/Botany_Manor/" },
+          { label: "Xbox", url: "https://www.xbox.com/en-US/games/store/botany-manor/9mzt90b954xf" },
+          { label: "Nintendo Switch", url: "https://www.nintendo.com/en-ca/store/products/botany-manor-switch/" },
+          { label: "PlayStation", url: "https://store.playstation.com/en-us/concept/10004416" }
+        ],
+        note: ""
+      },
+      "botany-manor-store": {
+        kicker: "Where To Play",
+        title: "Botany Manor Store Links",
+        subtitle: "The store-links page was a direct route to Botany Manor on each platform, paired with key art and a short developer credit.",
+        image: "http://static1.squarespace.com/static/58bc9fcf17bffc35906b2c61/t/64c27a875b11c92d4366ada8/1690466959278/KeyArt_4K.png?format=1500w",
+        chips: ["Store Hub", "Balloon Studios"],
+        cards: [
+          { title: "Developer", text: "Balloon Studios is credited directly on the page." },
+          { title: "Availability", text: "The page exists to send players straight to the correct storefront without adding extra editorial copy." }
+        ],
+        facts: ["Available on Steam, Xbox, and Nintendo Switch.", "The page keeps the purchase flow short and platform-first.", "Botany Manor is presented as a botanical puzzle adventure set inside a manor estate."],
+        platforms: ["Steam", "Xbox", "Nintendo Switch"],
+        actions: [
+          { label: "Steam", url: "https://store.steampowered.com/app/1425350/Botany_Manor/" },
+          { label: "Xbox", url: "https://www.xbox.com/en-US/games/store/botany-manor/9mzt90b954xf" },
+          { label: "Nintendo Switch", url: "https://www.nintendo.com/en-ca/store/products/botany-manor-switch/" }
+        ],
+        note: ""
+      },
+      "calico": {
+        kicker: "Featured Game",
+        title: "Calico",
+        subtitle: "In Calico, your only limitation is your imagination. Build the cat cafe of your dreams while uncovering magical potions and collecting cuddly animals from the nearby village.",
+        image: "http://static1.squarespace.com/static/58bc9fcf17bffc35906b2c61/t/5dcd8f0b29397e43c93f389a/1573752709470/Calico+1.png?format=1500w",
+        chips: ["RPG", "Simulation", "Community Sim"],
+        cards: [
+          { title: "Day-in-the-life sim", text: "Rebuild the town cat cafe, decorate it with furniture and pastries, and fill it with animals again." },
+          { title: "Pawsome Edition", text: "The page highlights new animals, a visual overhaul, updated UI, wallpaper and floor customization, and expanded cooking minigames." }
+        ],
+        facts: ["Every animal can be befriended and invited into your cafe life.", "Avatar customization is built around collectible clothing and styling.", "Recipes now include kitchen minigames rather than a simple static cooking flow."],
+        signals: ["Nintendo Switch", "Xbox Series", "PlayStation", "Steam", "Epic Games Store", "Humble Store"],
+        actions: [
+          { label: "Steam", url: "https://store.steampowered.com/app/1112890/Calico/" },
+          { label: "Epic Games Store", url: "https://store.epicgames.com/en-US/p/calico" },
+          { label: "Nintendo Switch", url: "https://www.nintendo.com/games/detail/calico-switch/" },
+          { label: "Xbox Series", url: "https://www.microsoft.com/en-us/p/Calico/9N7NH6DCL5LZ?activetab=pivot%3Aoverviewtab" },
+          { label: "PlayStation", url: "https://store.playstation.com/en-us/concept/10003748" },
+          { label: "Humble Store", url: "https://www.humblebundle.com/store/calico" }
+        ],
+        note: "Developer: Peachy Keen Games. Publisher: Whitethorn Games. MSRP listed on the page: $11.99 USD."
+      },
+      "calico-store": {
+        kicker: "Where To Play",
+        title: "Calico Store Links",
+        subtitle: "Calico is available across PC and console storefronts, and the internal route existed to send players to the platform they wanted.",
+        chips: ["Store Hub"],
+        cards: [
+          { title: "Platforms", text: "The Calico page links out to Nintendo Switch, Xbox, PlayStation, Steam, Epic Games Store, and Humble Store." },
+          { title: "Edition details", text: "The current page copy sits beside the Pawsome Edition update messaging and the cozy cafe fantasy." }
+        ],
+        facts: ["PC, Nintendo Switch, Xbox One, Xbox Series S|X, and PlayStation are all called out on the page.", "The route is platform-first and utility-driven."],
+        platforms: ["Nintendo Switch", "Xbox Series", "PlayStation", "Steam", "Epic Games Store", "Humble Store"],
+        actions: [
+          { label: "Steam", url: "https://store.steampowered.com/app/1112890/Calico/" },
+          { label: "Epic Games Store", url: "https://store.epicgames.com/en-US/p/calico" },
+          { label: "Nintendo Switch", url: "https://www.nintendo.com/games/detail/calico-switch/" },
+          { label: "Xbox Series", url: "https://www.microsoft.com/en-us/p/Calico/9N7NH6DCL5LZ?activetab=pivot%3Aoverviewtab" },
+          { label: "PlayStation", url: "https://store.playstation.com/en-us/concept/10003748" },
+          { label: "Humble Store", url: "https://www.humblebundle.com/store/calico" }
+        ],
+        note: ""
+      },
+      "lake": {
+        kicker: "Featured Game",
+        title: "Lake",
+        subtitle: "In Lake, Meredith Weiss takes a break from her big-city career to deliver mail in Providence Oaks, with choices that shape her two-week return home.",
+        image: "http://static1.squarespace.com/static/58bc9fcf17bffc35906b2c61/t/60b543ae7a4d1705d0537976/1722525976794/lake_1920x1080_titled.png?format=1500w",
+        chips: ["Graphic Adventure", "Slice of Life", "Narrative", "Indie"],
+        cards: [
+          { title: "Pacing", text: "Lake is framed around a slow pace, local relationships, and the pleasure of everyday routine." },
+          { title: "Story frame", text: "Choices, character encounters, and small-town atmosphere define the experience more than challenge or spectacle." }
+        ],
+        facts: ["The page framed Providence Oaks as a charming community rather than a quest space.", "The pitch depended on tone, character, and choice-driven flow."],
+        signals: ["PC", "Xbox One and Series X|S", "PlayStation 4 and 5", "Nintendo Switch"],
+        note: ""
+      },
+      "lake-store": {
+        kicker: "Where To Play",
+        title: "Lake Store Links",
+        subtitle: "Lake's store-links page collected the supported storefronts and identified Gamious as the developer.",
+        chips: ["Store Hub", "Gamious"],
+        cards: [
+          { title: "Platforms", text: "Steam, Xbox, PlayStation, Nintendo Switch, Epic Games Store, and Humble Bundle were all surfaced together." },
+          { title: "Use", text: "The page is a clean routing layer between the editorial game page and the storefront." }
+        ],
+        facts: ["Lake is presented as a narrative-driven release from Gamious.", "The page focuses on purchase clarity, not extra story copy."],
+        platforms: ["Steam", "Xbox", "PlayStation", "Nintendo Switch", "Epic Games Store", "Humble Bundle"],
+        note: ""
+      },
+      "mythwrecked": {
+        kicker: "Featured Game",
+        title: "Mythwrecked: Ambrosia Island",
+        subtitle: "In Mythwrecked, you play as Alex, a backpacker stranded on Ambrosia Island, where you help forgotten Greek gods recover their memories and build friendships to unlock their powers.",
+        image: "http://static1.squarespace.com/static/58bc9fcf17bffc35906b2c61/t/633d9e908ba5c86b3aea180c/1664993488283/MythWrecked.jpg?format=1500w",
+        chips: ["Narrative Adventure", "Treasure Hunt", "Friend-em-up", "Exploration"],
+        cards: [
+          { title: "Adventure loop", text: "Mythwrecked is built around non-linear exploration, friendship mechanics, and helping gods recover their memories." },
+          { title: "Setting", text: "Greek mythology is presented through warmth, curiosity, and island exploration rather than combat-first drama." }
+        ],
+        facts: ["Alex's relationship with the gods was a key progression layer.", "The page positioned the island as beautiful, mysterious, and welcoming to explore."],
+        signals: ["PC", "Xbox Game Pass", "Nintendo Switch", "PlayStation"],
+        note: ""
+      },
+      "mythwrecked-store": {
+        kicker: "Where To Play",
+        title: "Mythwrecked Store Links",
+        subtitle: "The Mythwrecked route page identifies Polygon Treehouse and pushes directly into available storefronts.",
+        chips: ["Store Hub", "Polygon Treehouse"],
+        cards: [
+          { title: "Developer", text: "Polygon Treehouse is named directly on the page." },
+          { title: "Platforms", text: "Steam and Xbox are surfaced as active routes, with wishlist language on additional platforms." }
+        ],
+        facts: ["This route is built as a compact utility page.", "The supporting copy stays focused on availability rather than repeating the full game pitch."],
+        platforms: ["Steam", "Xbox"],
+        note: ""
+      },
+      "all-games": {
+        kicker: "Catalog",
+        title: "Whitethorn Games - All Games",
+        subtitle: "The original all-games page was a broad visual catalog spanning cozy sims, narrative adventures, puzzles, and low-stress action.",
+        image: "http://static1.squarespace.com/static/58bc9fcf17bffc35906b2c61/t/6528535edd3d1b4bcd5c6301/1697139727445/WTG-Anniversary-Xbox+social+posts-01.jpg?format=1500w",
+        chips: ["Catalog Hub", "PC", "Xbox", "PlayStation", "Nintendo Switch"],
+        cards: [
+          { title: "Catalog view", text: "The page collects a wide mix of cozy sims, narrative adventures, puzzles, and approachable action under one publisher catalog." },
+          { title: "Platform spread", text: "PC, Xbox, PlayStation, and Nintendo Switch are all part of the catalog framing rather than treated as separate silos." }
+        ],
+        facts: ["The all-games page is image-led and browse-first.", "The catalog uses variety as proof of range while keeping a consistent low-stress publisher identity."],
+        games: ["Aground", "APICO", "Calico", "Lake", "Magical Delicacy", "Mythwrecked", "Wytchwood", "Slime Heroes", "Spray Paint Simulator"],
+        note: ""
+      },
+      "aground": { kicker: "Game Page", title: "Aground", subtitle: "Dig for resources, rebuild society, and uncover a deeper narrative as the world keeps opening up around you.", image: "http://static1.squarespace.com/static/58bc9fcf17bffc35906b2c61/t/605d7aefb487005be5c21cd7/1616739070857/aground_logo.png?format=1500w", chips: ["Survival", "Exploration", "Base Building"], cards: [{ title: "Overview", text: "Aground combines digging, rebuilding, and mystery-driven progression inside a side-view world that keeps expanding." }], facts: ["Rebuilding society is one of the page's strongest progression hooks."], signals: ["Xbox Series", "PlayStation", "Nintendo Switch", "Epic Games Store", "Humble Store"], note: "" },
+      "apico": { kicker: "Game Page", title: "APICO", subtitle: "A beekeeping and gardening sim about restoring ecosystems, rediscovering species, and learning through hands-on systems.", image: "http://static1.squarespace.com/static/58bc9fcf17bffc35906b2c61/t/6259b6f12dfafd5583b62bdf/1664832064049/APICO_logowbg.png?format=1500w", chips: ["Simulation", "Beekeeping", "Indie", "Co-op"], cards: [{ title: "Overview", text: "APICO mixes resource gathering and minigames with pollinator awareness and conservation." }], facts: ["The page balances deeper hobbyist systems with an inviting educational slant."], signals: ["Nintendo Switch", "PlayStation", "Steam", "Epic Games Store", "Humble Store"], note: "" },
+      "beasts": { kicker: "Game Page", title: "Beasts of Maravilla Island", subtitle: "Photograph extraordinary creatures across magical ecosystems while climbing, exploring, and solving light environmental puzzles.", image: "http://static1.squarespace.com/static/58bc9fcf17bffc35906b2c61/t/605d7bf90cc9e77b548bee50/1616739329156/beastsofmaravillaisland_web02.png?format=1500w", chips: ["Exploration", "Collectathon", "Adventure"], cards: [{ title: "Overview", text: "The core fantasy is wildlife photography, discovery, and creature behavior rather than combat." }], facts: ["Photographing magical wildlife is the center of the page pitch."], signals: ["Nintendo Switch", "Xbox Series", "PlayStation", "Steam", "Epic Games Store", "Humble Store"], note: "" },
+      "evans-remains": { kicker: "Game Page", title: "Evan's Remains", subtitle: "A mystery-thriller puzzler that blends graphic adventure storytelling with puzzle platforming.", image: "https://images.squarespace-cdn.com/content/v1/58bc9fcf17bffc35906b2c61/1588652539972-QS1FA8W5UNM6ESWHH816/00_0007_Capa-5.png?format=2500w", chips: ["Puzzle", "Adventure", "Mystery", "Graphic Novel"], cards: [{ title: "Overview", text: "The page leads with the disappearance mystery and the puzzle structure rather than spectacle." }], facts: ["It is framed as part graphic novel and part puzzle platformer."], signals: ["Nintendo Switch", "Xbox Series", "PlayStation", "Steam", "Epic Games Store", "Humble Store"], note: "" },
+      "kana-quest": { kicker: "Game Page", title: "Kana Quest", subtitle: "A puzzle game about learning Japanese Hiragana by rearranging characters into connected sound patterns.", image: "http://static1.squarespace.com/static/58bc9fcf17bffc35906b2c61/t/60417ffa3dbe4c300af7a57e/1573752709470/Calico+1.png?format=1500w", chips: ["Puzzle", "Educational", "Strategy"], cards: [{ title: "Overview", text: "Learning design and puzzle-grid play are treated as equal pillars of the experience." }], facts: ["The game stands out as one of the clearest educational titles in the catalog."], signals: ["PC", "Nintendo Switch", "Epic Games Store", "ESRB: E"], note: "" },
+      "magical-delicacy": { kicker: "Game Page", title: "Magical Delicacy", subtitle: "A wholesome pixel-art platformer about a young witch named Flora, ingredient gathering, cooking, and uncovering the secrets of Grat.", image: "http://static1.squarespace.com/static/58bc9fcf17bffc35906b2c61/t/63eae0ae0ade4918ae2b0c78/1676339132249/MagicalDelicacy_MainCapsule_english.jpg?format=1500w", chips: ["Metroidvania-lite", "Cooking", "Adventure", "Wholesome"], cards: [{ title: "Overview", text: "Platforming, local character interactions, cooking, and ingredient gathering are treated as parallel parts of the loop." }], facts: ["Exploration and cooking are presented as equal pillars."], signals: ["PC", "Xbox Game Pass", "PlayStation", "Nintendo Switch"], note: "" },
+      "onsen-master": { kicker: "Game Page", title: "Onsen Master", subtitle: "Revitalize onsen across the fantasy island of Izajima by crafting remedies for ailments and reconnecting local communities.", image: "http://static1.squarespace.com/static/58bc9fcf17bffc35906b2c61/t/605d7dfa0b8a964f74244668/1616739842704/onsenmaster_promo.png?format=1500w", chips: ["Narrative", "Adventure", "Single-player", "Visual Novel"], cards: [{ title: "Overview", text: "The page connects restorative service gameplay with supernatural worldbuilding and community repair." }], facts: ["Customer ailments and community restoration sit at the center of the pitch."], signals: ["Nintendo Switch", "Xbox Series", "Steam", "Epic Games Store"], note: "" },
+      "princess-farmer": { kicker: "Game Page", title: "Princess Farmer", subtitle: "A bright bunny-farmer fantasy that mixes story, match-3 action, daily challenges, outfits, and upbeat audiovisual style.", image: "http://static1.squarespace.com/static/58bc9fcf17bffc35906b2c61/t/6245dfecf54d6f2ed867a2d8/1648746479875/Header+Capsule_jpg.jpg?format=1500w", chips: ["Match-3", "Puzzle", "Visual Novel", "Casual"], cards: [{ title: "Overview", text: "The game is pitched as approachable, character-driven, and easy to learn." }], facts: ["Daily challenges and cosmetic unlocks are called out directly on the page."], signals: ["Nintendo Switch", "Xbox Series", "PlayStation", "Steam", "Epic Games Store", "Android", "iOS"], note: "" },
+      "recall": { kicker: "Game Page", title: "RE:CALL", subtitle: "A narrative adventure about changing your recollection of past events in order to alter the present and reshape the future.", image: "https://images.squarespace-cdn.com/content/v1/58bc9fcf17bffc35906b2c61/1650051230732-3TAB4OQHTIW0P7HQKNUB/RECALL_bricks.jpg?format=2500w", chips: ["Adventure", "Visual Novel", "Narrative"], cards: [{ title: "Overview", text: "Memory alteration is presented as the central mechanic, with present-day consequences tied to flashback choices." }], facts: ["The page explicitly positions recollection as the lever that changes the present."], signals: ["Nintendo Switch", "Xbox Series", "Steam", "Epic Games Store"], note: "" },
+      "slime-heroes": { kicker: "Game Page", title: "Slime Heroes", subtitle: "A whimsical 3D adventure where a slime hero saves the world from corruption solo or in co-op while combining magical gems into custom skills.", image: "http://static1.squarespace.com/static/58bc9fcf17bffc35906b2c61/t/65cb98ace83abf5c40e1fd3a/1707942526840/Key+Art.jpg?format=1500w", chips: ["Adventure", "Souls-like", "Co-op", "3D"], cards: [{ title: "Overview", text: "The page leans into approachable challenge, co-op play, and dynamic skill building." }], facts: ["Custom skills are created by combining magical gems."], signals: ["PC", "Xbox", "Nintendo Switch coming soon", "PlayStation coming soon"], note: "" },
+      "spray-paint-simulator": { kicker: "Game Page", title: "Spray Paint Simulator", subtitle: "Restore objects, run a painting business in Splatterville, and settle into colorful jobs, upgrades, and free-spray creativity.", image: "https://images.squarespace-cdn.com/content/v1/58bc9fcf17bffc35906b2c61/1741791173323-TVVRT3SMA661IE6JRJZF/SPS_KeyArtNoLogo4k.png?format=2500w", chips: ["Simulator", "Creative", "Relaxing", "Business Management"], cards: [{ title: "Overview", text: "Business progression and low-pressure creative fulfillment are both central to the page." }], facts: ["Free Spray mode is presented as a pure creative outlet once the business structure is in place."], signals: ["PC", "Xbox", "PlayStation", "Nintendo Switch"], note: "" },
+      "teacup": { kicker: "Game Page", title: "Teacup", subtitle: "A gentle narrative adventure about a shy frog searching for tea herbs before her tea party, with puzzles, mini-games, and woodland encounters along the way.", image: "http://static1.squarespace.com/static/58bc9fcf17bffc35906b2c61/t/5f56841a6699dc5f7ff4a376/1599505448001/teacupcover.jpg?format=1500w", chips: ["Adventure", "Narrative", "Cozy", "Puzzle"], cards: [{ title: "Overview", text: "The game is sold through tenderness, social encounters, and gentle errands rather than challenge." }], facts: ["Tea-party preparation is the narrative reason for exploration and mini-games."], signals: ["Nintendo Switch", "Xbox Series", "PlayStation", "Steam", "Humble Store", "Epic Games Store", "iOS", "Android"], note: "" },
+      "forest-cathedral": { kicker: "Game Page", title: "The Forest Cathedral", subtitle: "A first-person psychological thriller about DDT, Rachel Carson, and interconnected 2D and 3D puzzles.", image: "http://static1.squarespace.com/static/58bc9fcf17bffc35906b2c61/t/605e01fecb25bc7dfdde709f/1670961734440/TFC_header.jpg?format=1500w", chips: ["Narrative Adventure", "2D Platformer", "Thriller"], cards: [{ title: "Overview", text: "Environmental storytelling and Rachel Carson's perspective give the game a more serious and cerebral identity." }], facts: ["The puzzle structure bridges first-person exploration with 2D challenge spaces."], signals: ["PC", "Xbox Series S|X"], note: "" },
+      "we-should-talk": { kicker: "Game Page", title: "We should talk.", subtitle: "A dialogue-driven story set over one night at a bar, where your words and text exchanges decide whether your relationship survives the evening.", image: "http://static1.squarespace.com/static/58bc9fcf17bffc35906b2c61/t/605e0c7e331fd92bab44b496/1616776320260/weshouldtalk_header.jpg?format=1500w", chips: ["Narrative", "Dialogue-driven", "Romance", "Indie"], cards: [{ title: "Overview", text: "The page frames the game as a relationship conversation simulator where the wording of each exchange matters." }], facts: ["The bar setting and text-message back-and-forth are central to the structure."], signals: ["Nintendo Switch", "Xbox Series", "PlayStation", "Steam"], note: "" },
+      "wytchwood": { kicker: "Game Page", title: "Wytchwood", subtitle: "A crafting adventure set in a land of gothic fables, magical ingredients, enchantments, and strange countryside characters.", image: "https://images.squarespace-cdn.com/content/v1/58bc9fcf17bffc35906b2c61/1616775364406-HRQ1JCBLOZR3QGV4ILPV/wytchwood_01.jpg?format=2500w", chips: ["Adventure", "Crafting", "Fantasy", "Gothic"], cards: [{ title: "Overview", text: "The witchcraft loop and expressive fairytale world are the page's main draws." }], facts: ["The journey is framed more around crafting and judgement than combat."], signals: ["Epic Games Store", "Nintendo Switch", "Xbox Series", "PlayStation", "iOS", "Android"], note: "" },
+      "kernel-hearts": { kicker: "Game Page", title: "Kernel Hearts", subtitle: "Lead the M.A.H.O.U Unit up the Tower of Babel in a magical-girl roguelike with solo or co-op play and deep customization.", image: "https://images.squarespace-cdn.com/content/v1/58bc9fcf17bffc35906b2c61/1727796146436-2DMO2KYVVNWUQ938WYRV/keyart_noLogo_1920x1080.png?format=2500w", chips: ["Roguelike", "Co-Op", "Multiplayer", "Action"], cards: [{ title: "Overview", text: "Kernel Hearts pushes harder into action, sci-fi magical-girl identity, and ally bonding than most of the label's catalog." }], facts: ["The page marks a more kinetic edge within the broader Whitethorn lineup."], signals: ["Steam", "Epic Games Store", "Xbox Series", "Nintendo Switch 2", "PlayStation 5"], note: "" },
+      "epic-games-store": { kicker: "Platform Hub", title: "Epic Games Store Hub", subtitle: "This internal hub collected Whitethorn titles available through Epic Games Store in one place.", image: "http://static1.squarespace.com/static/58bc9fcf17bffc35906b2c61/t/691c9e376edb740344094186/1697139727445/WTG-Anniversary-Xbox+social+posts-01.jpg?format=1500w", chips: ["Platform Hub", "Epic"], cards: [{ title: "Catalog focus", text: "The page is a platform-filtered browse view built for players shopping by storefront first." }, { title: "Included games", text: "Aground, APICO, Beasts of Maravilla Island, Calico, Lake, Onsen Master, Princess Farmer, Teacup, The Forest Cathedral, and Wytchwood are all surfaced in the scrape." }], facts: ["The Epic hub keeps the publisher voice but shifts emphasis to quick platform discovery.", "The live external Epic store route remains available elsewhere on the page."], games: ["Aground", "APICO", "Beasts of Maravilla Island", "Calico", "Lake", "Onsen Master", "Princess Farmer", "Teacup", "The Forest Cathedral", "Wytchwood"], note: "" },
+      "nintendo-switch-games": { kicker: "Platform Hub", title: "Nintendo Switch Hub", subtitle: "The Switch page gathers Whitethorn releases available on Nintendo hardware into one browseable list.", image: "http://static1.squarespace.com/static/58bc9fcf17bffc35906b2c61/t/65284dfe4fea0235ac7a428f/1697139727445/WTG-Anniversary-Xbox+social+posts-01.jpg?format=1500w", chips: ["Platform Hub", "Nintendo Switch"], cards: [{ title: "Catalog focus", text: "Adventure, sim, and puzzle games are mixed together for a storefront-first view." }, { title: "Included games", text: "The page surfaces titles such as Aground, Calico, Kana Quest, Lake, Magical Delicacy, Mythwrecked, Slime Heroes, Spray Paint Simulator, Teacup, and Wytchwood." }], facts: ["The Nintendo page is one of the densest platform collections in the catalog scrape.", "It demonstrates how much of the label's catalog has landed on Switch."], games: ["Aground", "Calico", "Kana Quest", "Lake", "Magical Delicacy", "Mythwrecked", "Slime Heroes", "Spray Paint Simulator", "Teacup", "Wytchwood"], note: "" },
+      "playstation-games": { kicker: "Platform Hub", title: "PlayStation Hub", subtitle: "The PlayStation page collects Whitethorn games available through PlayStation store routes.", image: "http://static1.squarespace.com/static/58bc9fcf17bffc35906b2c61/t/65284c0f33bd6547fd23a02d/1695650447445/WTG-Anniversary-Xbox+social+posts-01.jpg?format=1500w", chips: ["Platform Hub", "PlayStation"], cards: [{ title: "Catalog focus", text: "This hub is a compact PlayStation browse page built around direct purchase routes." }, { title: "Included games", text: "The scrape explicitly surfaced Aground, Beasts of Maravilla Island, Calico, Lake, and Wytchwood." }], facts: ["The page pairs artwork with PlayStation store routing.", "It is a concise hardware-specific slice of the broader catalog."], games: ["Aground", "Beasts of Maravilla Island", "Calico", "Lake", "Wytchwood"], note: "" },
+      "xbox-games": { kicker: "Platform Hub", title: "Xbox Hub", subtitle: "This Xbox page combines publisher promotion with a broad set of Whitethorn releases available on Xbox.", image: "http://static1.squarespace.com/static/58bc9fcf17bffc35906b2c61/t/6511928a7086de04ea34cdfb/1697139727445/WTG-Anniversary-Xbox+social+posts-01.jpg?format=1500w", chips: ["Platform Hub", "Xbox"], cards: [{ title: "Catalog focus", text: "The page acts as a wide Xbox browse hub with direct store routing." }, { title: "Included games", text: "Aground, APICO, Botany Manor, Calico, Lake, Magical Delicacy, Mythwrecked, Slime Heroes, Spray Paint Simulator, and Wytchwood are all surfaced in the scrape." }], facts: ["The Xbox page shows the broadest console spread from the publisher catalog.", "It is a platform promo page rather than an editorial article."], games: ["Aground", "APICO", "Botany Manor", "Calico", "Lake", "Magical Delicacy", "Mythwrecked", "Slime Heroes", "Spray Paint Simulator", "Wytchwood"], note: "" },
+      "accessibility": { kicker: "Accessibility", title: "Accessibility", subtitle: "Whitethorn positions accessibility as part of its mission to make pleasant, cozy, and inclusive games for more players.", image: "http://static1.squarespace.com/static/58bc9fcf17bffc35906b2c61/t/5ec8d77eb4f8de1f772386c5/1590220671747/logcabin.png?format=1500w", chips: ["Trust Signal", "Inclusive"], cards: [{ title: "Mission", text: "Whitethorn says accessibility is part of its effort to serve players across a spectrum of lived experience and preferences." }, { title: "How the page works", text: "The page collects per-game accessibility links so players can review specific features before buying or playing." }], facts: ["Whitethorn says it is constantly working to improve accessibility.", "Feedback is routed to hello@whitethorngames.com.", "The page includes accessibility links for Aground, APICO, Botany Manor, Calico, Lake, Mythwrecked, Slime Heroes, Spray Paint Simulator, Teacup, Wytchwood, and many more."], actions: [{ label: "Email Whitethorn", url: "mailto:hello@whitethorngames.com" }], note: "" },
+      "support": { kicker: "Support", title: "Whitethorn Games Support", subtitle: "Need assistance with a game issue? The support page asks players to choose the right help path and then acts immediately on it.", image: "http://static1.squarespace.com/static/58bc9fcf17bffc35906b2c61/t/5ec8d77eb4f8de1f772386c5/1590220671747/logcabin.png?format=1500w", chips: ["Utility Page"], cards: [{ title: "Bug reports", text: "Players who encounter a bug are sent to a dedicated bug report form." }, { title: "Direct questions", text: "General questions are routed straight to hello@whitethorngames.com." }], facts: ["The support page is intentionally brief and action-led.", "It presents two clear options: report a bug or contact Whitethorn directly."], actions: [{ label: "Report a Bug", url: "https://forms.gle/jGBNeagGGjwJNTSQ9" }, { label: "Contact Us", url: "mailto:hello@whitethorngames.com" }], note: "" },
+      "publishing": { kicker: "Publishing", title: "Our Publishing Ideals", subtitle: "Whitethorn looks for accessible, rewarding, low-stress games and tailors publishing support to each developer's needs.", image: "http://static1.squarespace.com/static/58bc9fcf17bffc35906b2c61/t/632cd42caf70bd42450703fb/1664391269890/CareerPost.png?format=1500w", chips: ["Developer Page"], cards: [{ title: "What they look for", text: "The page describes a preference for comfortable, rewarding, and accessible experiences for players from many backgrounds." }, { title: "How they work", text: "Whitethorn emphasizes clear, constant communication and a supportive relationship throughout development and launch." }], facts: ["Pitches are accepted at any stage of development.", "Services called out on the page include funding, advising, and porting.", "The localization team is described as covering English, French, Italian, German, LatAm Spanish, Japanese, Chinese, Korean, and more."], actions: [{ label: "Publishing Agreement", url: "https://drive.google.com/file/d/1R73TjT6A2ULycXSSD6Bv1IJLEKMO2Oik/view?usp=sharing" }, { label: "Email Whitethorn", url: "mailto:hello@whitethorngames.com" }], note: "" },
+      "transparency": { kicker: "Trust Signal", title: "Transparency", subtitle: "Whitethorn says it is committed to complete and honest cooperation with employees, partners, customers, and development teams.", image: "http://static1.squarespace.com/static/58bc9fcf17bffc35906b2c61/t/633498655c61c2481d33f425/1663882288460/CareerPost.png?format=1500w", chips: ["Trust Signal", "Public Metrics"], cards: [{ title: "Transparency statement", text: "The page explains that transparency matters even in an industry shaped by NDAs, and frames disclosure as part of the company's operating philosophy." }, { title: "Public records", text: "Whitethorn also links out to its publishing agreement template, royalty statement sample, employment agreement, contractor agreement, Crunchbase, Pitchbook, and The Indie Houses." }], facts: ["Founded in 2016.", "Number of employees: 17.", "Average employee salary listed as $52,000.", "Whitethorn says it is located in a Federal Opportunity Zone and notes Erie Opportunity Fund as its only non-accelerator investor."], stats: ["CEO Salary: $79,000", "Average direct funding per title: $280,000", "Average direct marketing spend per title: $56,000", "Average percent of net revenue due to Whitethorn per title: 29.45%"], actions: [{ label: "Publishing Agreement Template", url: "https://drive.google.com/file/d/1R73TjT6A2ULycXSSD6Bv1IJLEKMO2Oik/view?usp=sharing" }, { label: "Royalty Statement Sample", url: "https://drive.google.com/file/d/1a8dwJcWUvS1cyuADYpbB-jO408UB5wnv/view?usp=sharing" }, { label: "Employment Agreement", url: "https://drive.google.com/file/d/1bczFUAfG2ezK9Fny9rr9oL0rCaSf4eKN/view?usp=sharing" }, { label: "Contractor Agreement", url: "https://drive.google.com/file/d/1cNfHd_wb8as0kAafxhgumQ3FrfemS4OU/view" }], note: "" },
+      "newsletter": { kicker: "Newsletter", title: "Newsletter", subtitle: "The newsletter page is a simple sign-up flow for updates, release news, and special offers.", image: "http://static1.squarespace.com/static/58bc9fcf17bffc35906b2c61/t/5ec8d77eb4f8de1f772386c5/1590220671747/logcabin.png?format=1500w", chips: ["Lead Capture"], cards: [{ title: "Signup fields", text: "The page collects first name, last name, and email address." }, { title: "Privacy", text: "Whitethorn explicitly says the newsletter respects player privacy." }], facts: ["The scrape also surfaced a ComicCon Erie promotion tied to subscriber confirmation.", "The page is a focused utility page rather than a large marketing destination."], note: "" },
+      "news": { kicker: "News", title: "News Center", subtitle: "The news archive highlights current announcements across Whitethorn's active and upcoming catalog.", image: "https://images.squarespace-cdn.com/content/v1/58bc9fcf17bffc35906b2c61/1682103571846-1U1XOLWCR145G2Y67CGO/Banner2.png", chips: ["News Archive"], cards: [{ title: "Recent coverage", text: "The scrape surfaced Kernel Hearts alpha news, the Colorbound publishing announcement, and Spray Paint Simulator release coverage." }, { title: "Catalog momentum", text: "The archive shows Whitethorn as an active label with both newly released and upcoming projects." }], facts: ["Kernel Hearts multiplayer closed alpha was announced during LAGS: Summer Game Fest 2025.", "Colorbound is presented as a puzzle platformer inspired by Aymara culture.", "Spray Paint Simulator was highlighted as available on PC, Xbox, and PlayStation."], games: ["Kernel Hearts", "Colorbound", "Spray Paint Simulator"], note: "" },
+      "careers": { kicker: "Careers", title: "Welcome to Whitethorn Games!", subtitle: "Currently, there are no open positions at Whitethorn Games, but the page still invites future applicants to get in touch.", image: "http://static1.squarespace.com/static/58bc9fcf17bffc35906b2c61/t/5ec8d77eb4f8de1f772386c5/1590220671747/logcabin.png?format=1500w", chips: ["Culture Page"], cards: [{ title: "Studio culture", text: "Whitethorn says it prides itself on a low-stress atmosphere and that its library of games follows suit." }, { title: "Open invitation", text: "Prospective candidates are told to send a CV or resume and a positive attitude, and the company will keep the application on file." }], facts: ["Accessibility, inclusion, and widening the audience for games are named directly as values.", "The page addresses a diverse group of creative minds rather than a single open role."], actions: [{ label: "Email hello@whitethorngames.com", url: "mailto:hello@whitethorngames.com" }], note: "" }
+    };
+
+    const modalShell = document.getElementById("detail-modal");
+    const modalKicker = document.getElementById("modal-kicker");
+    const modalTitle = document.getElementById("modal-title");
+    const modalSubtitle = document.getElementById("modal-subtitle");
+    const modalChips = document.getElementById("modal-chips");
+    const modalActions = document.getElementById("modal-actions");
+    const modalMedia = document.getElementById("modal-media");
+    const modalImage = document.getElementById("modal-image");
+    const modalGrid = document.getElementById("modal-grid");
+    const modalFactsSection = document.getElementById("modal-facts-section");
+    const modalFacts = document.getElementById("modal-facts");
+    const modalPlatformsSection = document.getElementById("modal-platforms-section");
+    const modalPlatforms = document.getElementById("modal-platforms");
+    const modalSignalsSection = document.getElementById("modal-signals-section");
+    const modalSignals = document.getElementById("modal-signals");
+    const modalGamesSection = document.getElementById("modal-games-section");
+    const modalGames = document.getElementById("modal-games");
+    const modalStatsSection = document.getElementById("modal-stats-section");
+    const modalStats = document.getElementById("modal-stats");
+    const modalNote = document.getElementById("modal-note");
+    let lastTrigger = null;
+
+    function renderChipRow(container, items) {
+      container.innerHTML = (items || []).map((item) => `<span class="modal-chip">${item}</span>`).join("");
+    }
+
+    function renderActions(container, items) {
+      container.innerHTML = (items || [])
+        .map((item) => `<a class="button button-secondary modal-action" href="${item.url}" target="_blank" rel="noreferrer">${item.label}</a>`)
+        .join("");
+    }
+
+    function renderList(container, items) {
+      container.innerHTML = (items || []).map((item) => `<li>${item}</li>`).join("");
+    }
+
+    function renderModal(key) {
+      const entry = modalContent[key];
+      if (!entry) return;
+
+      modalKicker.textContent = entry.kicker || "Overview";
+      modalTitle.textContent = entry.title || "";
+      modalSubtitle.textContent = entry.subtitle || "";
+      renderChipRow(modalChips, entry.chips || []);
+      modalActions.hidden = !(entry.actions && entry.actions.length);
+      renderActions(modalActions, entry.actions || []);
+
+      if (entry.image) {
+        modalImage.src = entry.image;
+        modalImage.alt = entry.title || "Modal artwork";
+        modalMedia.hidden = false;
+      } else {
+        modalImage.removeAttribute("src");
+        modalImage.alt = "";
+        modalMedia.hidden = true;
+      }
+
+      modalGrid.innerHTML = (entry.cards || [])
+        .map((card) => `<article class="modal-card"><h4>${card.title}</h4><p>${card.text}</p></article>`)
+        .join("");
+
+      modalFactsSection.hidden = !(entry.facts && entry.facts.length);
+      renderList(modalFacts, entry.facts || []);
+
+      modalPlatformsSection.hidden = !(entry.platforms && entry.platforms.length);
+      renderChipRow(modalPlatforms, entry.platforms || []);
+
+      modalSignalsSection.hidden = !(entry.signals && entry.signals.length);
+      renderList(modalSignals, entry.signals || []);
+
+      modalGamesSection.hidden = !(entry.games && entry.games.length);
+      renderChipRow(modalGames, entry.games || []);
+
+      modalStatsSection.hidden = !(entry.stats && entry.stats.length);
+      renderList(modalStats, entry.stats || []);
+
+      modalNote.textContent = entry.note || "";
+      modalNote.hidden = !entry.note;
+    }
+
+    function openModal(trigger) {
+      const key = trigger.getAttribute("data-modal-key");
+      renderModal(key);
+      lastTrigger = trigger;
+      modalShell.classList.add("is-open");
+      modalShell.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeModal() {
+      modalShell.classList.remove("is-open");
+      modalShell.setAttribute("aria-hidden", "true");
+      document.body.style.overflow = "";
+      if (lastTrigger) lastTrigger.focus();
+    }
+
+    document.querySelectorAll(".modal-trigger").forEach((trigger) => {
+      trigger.addEventListener("click", () => openModal(trigger));
+    });
+
+    modalShell.querySelectorAll("[data-modal-close]").forEach((node) => {
+      node.addEventListener("click", closeModal);
+    });
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && modalShell.classList.contains("is-open")) {
+        closeModal();
+      }
+    });
+  </script>
+</body>
+</html>
